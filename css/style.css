@@ -1,0 +1,28 @@
+/* Estilos de apoio que não fazem sentido como classes utilitárias soltas */
+
+#code-output {
+  font-family: "Cascadia Code", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.tok-tag { color: #f472b6; }
+.tok-attr { color: #93c5fd; }
+.tok-string { color: #a5d6a7; }
+.tok-keyword { color: #c4b5fd; font-weight: 600; }
+.tok-comment { color: #64748b; font-style: italic; }
+
+#sidebar {
+  transition: transform 0.25s ease;
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
